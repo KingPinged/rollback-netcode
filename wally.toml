@@ -1,0 +1,9 @@
+[package]
+name = "kingpinged/rollback-netcode"
+version = "1.0.0"
+registry = "https://github.com/upliftgames/wally-index"
+realm = "shared"
+description = "GGPO-style rollback netcode for Roblox. Deterministic simulation, input prediction, and automatic resimulation."
+license = "MIT"
+
+[dependencies]

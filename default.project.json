@@ -1,0 +1,12 @@
+{
+	"name": "RobloxRollback",
+	"tree": {
+		"$className": "Folder",
+		"core": {
+			"$path": "src/core"
+		},
+		"network": {
+			"$path": "src/network"
+		}
+	}
+}
